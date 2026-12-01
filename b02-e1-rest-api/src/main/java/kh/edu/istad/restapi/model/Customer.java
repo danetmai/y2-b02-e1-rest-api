@@ -21,6 +21,6 @@ public class Customer {
     @Column(nullable = false)
     private Boolean status;
 
-    @OneToOne(mappedBy = "customer")
+    @OneToOne
     private User user;
 }

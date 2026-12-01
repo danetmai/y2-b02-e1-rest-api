@@ -28,6 +28,6 @@ public class User {
     @Column(nullable = false, length = 36)
     private String fullName;
 
-    @OneToOne
+    @OneToOne(mappedBy = "user")
     private Customer customer;
 }

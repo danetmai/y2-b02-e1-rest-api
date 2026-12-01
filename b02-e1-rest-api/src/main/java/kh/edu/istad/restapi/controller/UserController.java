@@ -48,9 +48,7 @@ public class UserController {
 
 
     @GetMapping
-    public List<UserDto> getAll(
-            @RequestParam(required = false, defaultValue = "") String keyword
-    ) {
-        return userService.getAll(keyword);
+    public List<UserDto> getAll() {
+        return userService.getAll();
     }
 }
